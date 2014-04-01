@@ -3,9 +3,6 @@ A complete stack for the MO software is provided, and includes a demo transport 
 The following diagram shows the components and how they are deployed into two consumer and provider applications:
 
 ![](https://rawgithub.com/esa/CCSDS_MO/master/ESA_Example_Components.svg)
-![](https://rawgithub.com/potherca/StackOverflow/gh-pages/question.13808020.include-an-svg-hosted-on-github-in-markdown/controllers_brief.svg)
- 
-
 
 ### Demo Client/Provider Application
 This component implements a simple service that demonstrates the basics of the MAL and also how this is implemented in Java. It provides two applications, a client consumer application and a provider application, that interact with each other driven by a graphical interface. The example service provides simple test operations and also a simple publish/subscribe example that is like a simple parameter service. The provider application allows you to control the size of the parameter pool and also the publish rate, whereas the consumer allows you to configure the subscription.
