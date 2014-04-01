@@ -2,6 +2,8 @@ A complete stack for the MO software is provided, and includes a demo transport 
 
 The following diagram shows the components and how they are deployed into two consumer and provider applications:
 
+![](https://rawgithub.com/esa/CCSDS_MO/master/ESA_Example_Components.svg)
+![](https://rawgithub.com/potherca/StackOverflow/gh-pages/question.13808020.include-an-svg-hosted-on-github-in-markdown/controllers_brief.svg)
  
 
 
