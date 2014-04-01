@@ -1,7 +1,6 @@
 A complete stack for the MO software is provided, and includes a demo transport (using Java RMI), two demo message encoders (binary and string based), and a simple demo application.
 
 The following diagram shows the components and how they are deployed into two consumer and provider applications:
-
 ![](https://rawgithub.com/esa/CCSDS_MO/master/ESA_Example_Components.svg)
 
 ### Demo Client/Provider Application
