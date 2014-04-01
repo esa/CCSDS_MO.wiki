@@ -1,9 +1,9 @@
-A complete stack for the MO software is provided, and includes a demo transport (using Java RMI), two demo message encoders (binary and string based), and a simple demo application.
+A complete stack for the MO software is provided, and includes an example transport (using Java RMI), several example message encoders (binary and string based), and a simple example application.
 
 The following diagram shows the components and how they are deployed into two consumer and provider applications:
 ![](https://rawgithub.com/esa/CCSDS_MO/master/ESA_Example_Components.svg)
 
-### Demo Client/Provider Application
+### Example Client/Provider Application
 This component implements a simple service that demonstrates the basics of the MAL and also how this is implemented in Java. It provides two applications, a client consumer application and a provider application, that interact with each other driven by a graphical interface. The example service provides simple test operations and also a simple publish/subscribe example that is like a simple parameter service. The provider application allows you to control the size of the parameter pool and also the publish rate, whereas the consumer allows you to configure the subscription.
 
 ### Service Specific API
@@ -28,7 +28,7 @@ Provides the required access control and security component for the MAL implemen
 The standard MAL Transport API in Java as specified in the Java MAL API specification.
  
 ### Transport Adapter Implementation
-Maps from the standard transport API to the relevant interface for the chosen transport. A single example transport based on RMI is supplied. It is designed to use a message encoder, using the standard encoder API of the Java MAL API, and two are provided, a binary encoder and a string based encoder.
+Maps from the standard transport API to the relevant interface for the chosen transport. A single example transport based on RMI is supplied. It is designed to use a message encoder, using the standard encoder API of the Java MAL API, and several are provided.
 
 ### Message Transport
 In the example deployment it uses the built in Java RMI protocol as a transport.
