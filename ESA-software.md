@@ -3,5 +3,5 @@ The ESA software library provides a complete implementation of the MAL and inclu
 Depending on what you'd like to do, one of the following articles might help:
 * [What components are included](ESA software components)
 * [How do I build it](Building the ESA software)
-* [The demonstration applications](ESA demonstration application)
-* [The Example transport adapter](ESA example transport adapter)
+* [The demonstration application](ESA demonstration application)
+* [The example transport adapter](ESA example transport adapter)
