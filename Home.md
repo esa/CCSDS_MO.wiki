@@ -12,10 +12,12 @@ There are many ways to get started with MO, the following are a few start points
 * [[Example applications]]
 
 ## Software
-
+Currently there are two open source implementations of the MO software stack available, both are open source:
+* [[ESA software]]
+* [[CNES software]]
 
 ## How to get support
-
+<<mailing list>>
 
 ## How can I help?
-
+The MO specifications are developed by the CCSDS standards organisation and if you'd like to get involved in that route then you can look to [participate](http://public.ccsds.org/participation/default.aspx). However, if you're interested in helping out with software then much of the currently available software is open source and we welcome interest and contributions that way.
