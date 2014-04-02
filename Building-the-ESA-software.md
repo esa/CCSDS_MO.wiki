@@ -3,7 +3,7 @@ The components are written in Java so a recent version of the Java Development K
 [Apache Maven](http://maven.apache.org/) is used to build the components. If you are not familiar with Maven it is recommended that you spend [five minutes learning the basics of Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) before continuing as it will make understanding the build system a lot easier.
 
 ### Getting the code
-Pre-built stable versions of the components are held in [Maven Central]() so, depending on what you are interested in, it might be that you only need some of the components.
+Pre-built stable versions of the components are held in [Maven Central](http://search.maven.org) so, depending on what you are interested in, it might be that you only need some of the components.
 
 The components are held in several source code repositories on the [ESA GitHub site](http://github.com/esa).
 The following repositories are used to hold the component source:
@@ -18,6 +18,31 @@ The following repositories are used to hold the component source:
 
 
 ### Compiling
-Each component repository contains a Maven build file (called a POM) so Maven should be used to build the components. However there is a dependency between the components so the build order is quite important.
+Each component repository contains a Maven build file (called a POM) so Maven should be used to build the components. However there is a dependency between the components so the build order is quite important. The list below gives the dependencies for each component group:
+
+* MO XML repository
+  * No dependencies
+* ESA Top level POM
+  * No dependencies
+* ESA Java Stub generator
+  * MO XML
+  * ESA Top level POM
+* MAL and Service APIs
+  * MO XML
+  * ESA Top level POM
+  * ESA Java Stub generator
+* Transports and Encodings
+  * ESA Top level POM
+  * ESA MAL API
+* ESA Java MAL Implementation
+  * ESA Top level POM
+  * ESA MAL API
+* ESA Example applications
+  * ESA Top level POM
+  * ESA Java Stub generator
+  * ESA MAL API
+  * ESA Java MAL Implementation
+
+By default the transports and Encoding components do not include a dependency on any specific implementation of the MAL API. This is to allow them to be used without issues with other MAL implementations such as that provided by CNES. However it is likely that the ESA MAL API will be used, certainly during compilation or development, so the POMs for these components have a Maven profile already included that adds in the dependency for the ESA MAL API. This profile is called "ESA".
 
 The first time this is executed it may take some time as Maven will download all the required build components from the internet. Following builds should be much quicker.
