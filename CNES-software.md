@@ -1,0 +1,1 @@
+The CNES software is Open Source but must be requested from CNES directly.
