@@ -16,6 +16,7 @@ The following repositories are used to hold the component source:
 * [ESA Java MAL Implementation](https://github.com/esa/CCSDS_MO_MAL_IMPL)
 * [ESA Example applications](https://github.com/esa/CCSDS_MO_APPS)
 
+Each of the above links to a GitHub repository, you should clone the ones you need and build them as described below.
 
 ### Compiling
 Each component repository contains a Maven build file (called a POM) so Maven should be used to build the components. However there is a dependency between the components so the build order is quite important. The list below gives the dependencies for each component group:
