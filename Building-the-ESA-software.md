@@ -2,9 +2,10 @@
 The components are written in Java so a recent version of the Java Development Kit (at least version 1.5) is required.
 [Apache Maven](http://maven.apache.org/) is used to build the components. If you are not familiar with Maven it is recommended that you spend [five minutes learning the basics of Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) before continuing as it will make understanding the build system a lot easier.
 
-### Getting the code
-Pre-built stable versions of the components are held in [Maven Central](http://search.maven.org) so, depending on what you are interested in, it might be that you only need some of the components.
+Pre-built stable versions of the components are held in [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22int.esa.ccsds.mo%22) so, depending on what you are interested in, it might be that you only need to build some of the components.
 
+Many other build systems, such as Apache Ant and Gradle, can access Maven Central so you might find your preferred build system supports using the pre-built versions directly.
+### Getting the code
 The components are held in several source code repositories on the [ESA GitHub site](http://github.com/esa).
 The following repositories are used to hold the component source:
 
@@ -21,10 +22,10 @@ Each of the above links to a GitHub repository, you should clone the ones you ne
 ### Compiling
 Each component repository contains a Maven build file (called a POM) so Maven should be used to build the components. However there is a dependency between the components so the build order is quite important. The list below gives the dependencies for each component group:
 
-* MO XML repository
-  * No dependencies
 * ESA Top level POM
   * No dependencies
+* MO XML repository
+  * ESA Top level POM
 * ESA Java Stub generator
   * MO XML
   * ESA Top level POM
