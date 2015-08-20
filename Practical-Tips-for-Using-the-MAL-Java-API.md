@@ -1,5 +1,3 @@
-<h1 class="title">Practical Tips for Using the MAL Java API</h1>
-</div>
 <h1 id="introduction-to-the-concepts">Introduction to the concepts</h1>
 <h2 id="basics">Basics</h2>
 <h3 id="who-should-read-this">Who should read this?</h3>
