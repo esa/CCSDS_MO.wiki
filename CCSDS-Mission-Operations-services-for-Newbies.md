@@ -2,7 +2,7 @@ Introduction to CCSDS Mission Operations services including a guided tutorial.
 
 The guide can be found here:
 
-[CCSDS MO for Newbies](https://drive.google.com/file/d/0B956jY-6lJ52VkQ3MVZhVUdRS0U)
+[CCSDS MO for Newbies](https://drive.google.com/open?id=0B956jY-6lJ52TWphOUZJblVnV2s)
 
 
 
