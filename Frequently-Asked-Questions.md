@@ -10,7 +10,7 @@ The Aggregation Service allows the monitoring of multiple Parameters simultaneou
 Each Parameter Set has two Time related values, deltaTime and intervalTime. 
 
 * _deltaTime_ is the time between a Parameter Set and it's previous. If the Parameter Set is the first, then deltaTime is relative to the aggregation's report timestamp (i.e. the MAL message delivering the aggregation).
-* _intervalTime_ is the time between each Parameter Value in the Parameter Set.
+* _intervalTime_ is the time between each Parameter in the Parameter Set.
 
 Note that both deltaTime and intervalTime are optional fields, the default value is 0.
 
