@@ -7,3 +7,5 @@
 [[Documentation]]
 
 [[Software]]
+
+[[FAQ|Frequently Asked Questions]]
