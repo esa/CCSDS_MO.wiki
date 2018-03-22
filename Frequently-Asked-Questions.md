@@ -17,7 +17,7 @@ Note that both deltaTime and intervalTime are optional fields, the default value
 
 # What accuracy can be supported for aggregations?
 
-Timestamp intervals in the Aggregations are defined using the Duration field type as defined in the Message Abstraction Layer.
+Timestamp intervals in the Aggregations are defined using the Duration field type as defined in the [Message Abstraction Layer](https://public.ccsds.org/Pubs/521x0b2e1.pdf).
 
 > The Duration structure (...) represents a length of time in seconds. It may contain a fractional component. 
 
